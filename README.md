@@ -1,16 +1,27 @@
-# React + Vite
+# Personal Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Персональна стартова сторінка для браузера, зроблена для щоденної роботи та навчання. Усі локальні дані зберігаються в `localStorage`, а живі статуси підтягуються через API.
 
-Currently, two official plugins are available:
+## Що реалізовано
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Шапка:** годинник, дата, рядок швидкого пошуку в Google та перемикач тем (темна, тепла темна, світла). Також підтягується погода в Києві, індекс якості повітря (AQI з кольоровою індикацією) та курси USD/EUR від НБУ.
+- **Стан системи:** показує наявність світла (мережа, EcoFlow або відключення), найближчий слот графіка відключень та статус повітряної тривоги в Києві. Дані беруться з власного FastAPI бекенду.
+- **Таймер фокуса:** режими фокуса та перерви, налаштування часу кроками по 5 хвилин або через швидкі пресети, звуковий сигнал завершення через Web Audio API та режим Deep Work, який приховує зайві блоки.
+- **Фокус дня:** список цілей на день з додаванням через Enter, очищенням виконаних та автоматичним скиданням списку о 00:00.
+- **Нотатки:** швидкий блокнот з трьома вкладками (Чернетка, Навчання, Посилання) та автозбереженням.
+- **Трекер звичок:** список регулярних звичок та календар-теплова карта за місяць у стилі GitHub. Можна додавати або видаляти звички, відмічати виконання за поточний чи минулі дні та переглядати історію за попередні місяці.
 
-## React Compiler
+## Стек
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React (Vite)
+- JavaScript (ES6+)
+- CSS (CSS Variables, адаптивна сітка)
+- lucide-react
+- Open-Meteo API, NBU API, власний FastAPI бекенд
 
-## Expanding the ESLint configuration
+## Запуск локально
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Клонуйте репозиторій та встановіть залежності:
+
+```bash
+npm install
